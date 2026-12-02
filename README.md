@@ -1,15 +1,15 @@
 # Cyber Notes 🛡️
 
-Siber güvenlik, Red Team, Linux ve IT sistem yönetimi üzerine kişisel çalışma notlarım, lab çözümlerim ve teknik kaynaklarım.
+Personal knowledge base for Cybersecurity, Red Teaming, Linux Systems Administration, and IT Troubleshooting.
 
-## 📂 Dizin Yapısı
-- `sysdesks/` — IT Helpdesk & Linux sistem yönetimi vaka çözümleri
-- `hackviser/` — Siber güvenlik lab ve sınav notları
-- `htb-thm/` — Hack The Box & TryHackMe write-up'ları
-- `cheatsheets/` — Hızlı erişim komut özetleri (Linux, Nmap, Web vb.)
-- `certificates/` — Tamamlanan eğitim ve sertifikalar
+## 📂 Repository Structure
+- `sysdesks/` — IT Helpdesk & Linux administration troubleshooting cases
+- `hackviser/` — Cybersecurity lab notes and exam walkthroughs
+- `htb-thm/` — Hack The Box & TryHackMe retired machine write-ups
+- `cheatsheets/` — Quick-reference command sheets (Linux, Nmap, Web, etc.)
+- `certificates/` — Completed courses and certifications
 
-## 🎯 Aktif Odak
-- Linux Sistem Yönetimi & Networking
-- Offensive Security / Red Team Temelleri
-- Web Uygulama Güvenliği
+## 🎯 Current Focus
+- Linux Systems Administration & Networking
+- Offensive Security & Red Team Fundamentals
+- Web Application Security
