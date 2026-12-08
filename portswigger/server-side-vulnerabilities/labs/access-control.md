@@ -74,3 +74,18 @@ Locate `carlos` in the user list and click **Delete** to solve the lab.
 * Never rely on obscurity (hiding UI links or using non-obvious URLs) as an access control mechanism.
 * Enforce strict server-side authentication and role-based access control (RBAC) checks on every sensitive endpoint.
 * Avoid listing sensitive administrative or internal routes in `/robots.txt`.
+
+
+
+<img width="601" height="80" alt="image" src="https://github.com/user-attachments/assets/63d53289-8f17-42b7-8090-691d31d1f619" />
+<img width="1220" height="460" alt="image" src="https://github.com/user-attachments/assets/d31ec758-d459-4a3b-8548-ab68f195ba42" />
+
+
+
+
+<img width="1113" height="476" alt="image" src="https://github.com/user-attachments/assets/05e4e6e1-321d-4bc9-bce7-0bd128dea60e" />
+
+
+<img width="1244" height="618" alt="image" src="https://github.com/user-attachments/assets/7d63bec8-e352-441a-b2e0-8b266c3bc5e2" />
+
+<img width="1243" height="460" alt="image" src="https://github.com/user-attachments/assets/6a0d62ce-a28e-433f-a7ae-53e1500192f3" />
